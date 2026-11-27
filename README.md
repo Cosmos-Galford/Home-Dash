@@ -61,7 +61,7 @@ obexd (BlueZ)  --D-Bus-->  sms_poller.py  --SQLite-->  llm_worker.py  --SQLite--
 ## Install
 
 Keep all files together exactly as in this folder (`install.sh` expects `static/` beside it).
-
+Keep the install in its own directory it moves files around.
 ```bash
 # 1. Make sure the clock is right (a Pi with no network starts with a stale clock)
 sudo timedatectl set-ntp false
